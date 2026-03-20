@@ -10,6 +10,11 @@ npm install
 npm run serve
 ```
 
+### Run json server and hot-reloads for development (must be run in separate terminal)
+```
+npx json-server --watch data/db.json
+```
+
 ### Compiles and minifies for production
 ```
 npm run build
